@@ -10,8 +10,6 @@
 
 <p>Kazuto es un bot de música diseñado para brindarte la mejor experiencia auditiva en tu servidor de Discord. Con un ping bajo y disponible las 24 horas del día, los 7 días de la semana, Kazuto garantiza una reproducción de música fluida y sin interrupciones.</p>
 
-<p style="text-align: center;"><img src="imagen2.png" alt="Kazuto Bot" width="300"></p>
-
 <h3>Funcionalidades Destacadas:</h3>
 
 <ul>
@@ -19,8 +17,6 @@
   <li><strong>Disponibilidad 24/7:</strong> ¡La fiesta nunca se detiene con Kazuto! Está siempre listo para acompañarte en cualquier momento del día.</li>
   <li><strong>Economía y Más:</strong> Además de ser un bot de música, Kazuto ofrece características adicionales como economía, ¡para que tu servidor sea aún más divertido y atractivo!</li>
 </ul>
-
-<p style="text-align: center;"><img src="imagen3.png" alt="Funcionalidades de Kazuto" width="300"></p>
 
 <h3>¿Qué Puedes Esperar de Esta Guía?</h3>
 
